@@ -1,0 +1,122 @@
+[11-Jul-2026 23:15:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/_auth.php(41): db()
+#2 /home/halaepxd/public_html/api/state.php(5): require_user()
+#3 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:16:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:16:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:16:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:16:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:16:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:16:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/admin_api.php(20): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/catalog.php(6): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/_auth.php(41): db()
+#2 /home/halaepxd/public_html/api/profile.php(4): require_user()
+#3 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
+[11-Jul-2026 23:17:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[28000] [1045] Access denied for user 'CPUSER_hpuser'@'localhost' (using password: YES) in /home/halaepxd/public_html/api/db.php:7
+Stack trace:
+#0 /home/halaepxd/public_html/api/db.php(7): PDO->__construct()
+#1 /home/halaepxd/public_html/api/ai_picks.php(6): db()
+#2 {main}
+  thrown in /home/halaepxd/public_html/api/db.php on line 7
